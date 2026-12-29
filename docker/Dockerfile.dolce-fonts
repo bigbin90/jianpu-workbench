@@ -1,0 +1,8 @@
+# 简谱识别 / 转换容器（dolce CLI 在宿主机目录 eval/dolce/ 里，运行时挂载到 /ws）
+# 必须装中文字体和 fontconfig：dolce 在 Linux 上靠系统字体量字宽，
+# 缺字体会导致导出的 jianpu.svg 里每个字 x 偏移都是 0，浏览器里整行音符叠成一团（不报错，静默坏掉）。
+# 构建：docker build -t dolce-fonts:1.0 -f docker/Dockerfile.dolce-fonts docker
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        fonts-noto-cjk fontconfig \
+    && rm -rf /var/lib/apt/lists/*

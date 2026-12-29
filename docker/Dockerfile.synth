@@ -1,0 +1,5 @@
+# 演奏音频合成容器：fluidsynth + 挂载进来的 SF2 音色库 / MIDI
+# 构建：docker build -t dolce-synth:1.0 -f docker/Dockerfile.synth docker
+FROM ubuntu:24.04
+RUN apt-get update && apt-get install -y --no-install-recommends fluidsynth \
+    && rm -rf /var/lib/apt/lists/*

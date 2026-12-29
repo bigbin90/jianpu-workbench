@@ -1,0 +1,29 @@
+# 运行数据：曲谱图片、识别结果、渲染产物（WAV/MP3 很大，且曲谱可能涉版权，不要提交）
+atlas/
+searched-images/
+dist-test/
+
+# 第三方下载 / 构建产物（按 README 自行获取）
+eval/
+*.tar.gz
+
+# 内部文档与测试脚本（不随仓库发布）
+app/README.md
+简谱识别效果评估_2026-12-28.md
+tools/
+*.miora
+
+# 内部工作目录
+.workbuddy/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# 编辑器 / 系统
+.DS_Store
+.idea/
+.vscode/
