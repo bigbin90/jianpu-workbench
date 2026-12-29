@@ -35,6 +35,11 @@ LOCAL_DOLCE = os.path.join(ROOT, 'eval', 'dolce-main', 'crates', 'target', 'rele
 MODELS = os.path.join(ROOT, 'eval', 'dolce', 'dolce-cli-0.9.2-linux-x64', 'models')
 DOLCE_DIR = 'eval/dolce/dolce-cli-0.9.2-linux-x64'
 
+# 上传曲谱图片：统一存到 atlas/images/（曲名.png）；识别结果与渲染产物也都在 atlas/ 下
+UPLOAD_MAX_BYTES = 25 * 1024 * 1024      # 单张上限 25 MB
+UPLOAD_MAX_SIDE = 4000                   # 长边超过 4000px 等比缩小：OMR 内存随像素涨（实测 15.7MPx 峰值 520MB）
+UPLOAD_NAME_MAX = 60
+
 for d in (EDITS, RENDERS):
     os.makedirs(d, exist_ok=True)
 
@@ -1448,8 +1453,8 @@ def recheck_piece(name, current_text=None):
 
 
 def piece_names():
-    imgs = {f[:-4] for f in os.listdir(IMAGES) if f.endswith('.png')}
-    rec = {f[:-4] for f in os.listdir(OUT123) if f.endswith('.123')}
+    imgs = {f[:-4] for f in os.listdir(IMAGES) if f.endswith('.png')} if os.path.isdir(IMAGES) else set()
+    rec = {f[:-4] for f in os.listdir(OUT123) if f.endswith('.123')} if os.path.isdir(OUT123) else set()
     return sorted(imgs | rec)
 
 
@@ -1593,6 +1598,95 @@ def api_recheck(name):
         return jsonify({'error': '没有原图，无法重识别', 'results': []})
     data = request.get_json(force=True, silent=True) or {}
     return jsonify(recheck_piece(name, data.get('text')))
+
+
+# ---------------------------------------------------------------- 上传新曲谱 + 首次识别
+
+_BAD_NAME_CHARS = set('/\\:*?"<>|') | {chr(c) for c in range(32)}
+
+
+def _safe_piece_name(name):
+    """曲名（= 文件名主干）校验：不允许路径分隔符 / 控制字符 / 首尾点，长度 ≤ 60。返回 (name, None) 或 (None, 错误)。"""
+    name = (name or '').strip()
+    if not name:
+        return None, '曲名不能为空'
+    if len(name) > UPLOAD_NAME_MAX:
+        return None, '曲名太长（最多 %d 个字符）' % UPLOAD_NAME_MAX
+    if name.startswith('.') or name.endswith('.'):
+        return None, '曲名不能以点开头或结尾'
+    if any(ch in _BAD_NAME_CHARS for ch in name):
+        return None, '曲名不能包含 / \\ : * ? " < > | 或控制字符'
+    return name, None
+
+
+@app.post('/api/upload')
+def api_upload():
+    """上传一张简谱图片 → 存为 atlas/images/<曲名>.png。
+    只存图不识别；识别走 POST /api/piece/<曲名>/recognize（结果写 atlas/out123/，渲染产物在 atlas/renders/）。
+    不删除任何文件；同名曲目直接拒绝，不覆盖。"""
+    f = request.files.get('file')
+    if f is None or not f.filename:
+        return jsonify({'error': '没有收到文件'}), 400
+    # 客户端显式传了 name 就严格按它来（空串也报错）；没传才退回文件名主干
+    if 'name' in request.form:
+        raw = request.form.get('name')
+    else:
+        raw = os.path.splitext(os.path.basename(f.filename))[0]
+    name, err = _safe_piece_name(raw)
+    if err:
+        return jsonify({'error': err}), 400
+    data = f.read(UPLOAD_MAX_BYTES + 1)
+    if len(data) > UPLOAD_MAX_BYTES:
+        return jsonify({'error': '图片太大（上限 25 MB）'}), 400
+    dst = os.path.join(IMAGES, name + '.png')
+    if os.path.exists(dst):
+        return jsonify({'error': '已存在同名曲目「%s」，请换一个曲名' % name}), 409
+    import io
+    from PIL import Image, ImageOps
+    try:
+        im = Image.open(io.BytesIO(data))
+        im.load()
+        im = ImageOps.exif_transpose(im)          # 手机照片按 EXIF 方向摆正
+    except Exception as e:
+        return jsonify({'error': '不是可识别的图片：' + str(e)[:120]}), 400
+    if im.mode not in ('L', 'RGB'):
+        im = im.convert('RGB')
+    w, h = im.size
+    side = max(w, h)
+    scaled = False
+    if side > UPLOAD_MAX_SIDE:
+        s = UPLOAD_MAX_SIDE / float(side)
+        im = im.resize((max(1, int(round(w * s))), max(1, int(round(h * s)))), Image.Resampling.LANCZOS)
+        scaled = True
+    os.makedirs(IMAGES, exist_ok=True)
+    im.save(dst)
+    return jsonify({'ok': True, 'name': name, 'image': '/media/atlas/images/%s.png' % name,
+                    'size': [im.size[0], im.size[1]], 'scaled': scaled,
+                    'saved': os.path.relpath(dst, ROOT)})
+
+
+@app.post('/api/piece/<name>/recognize')
+def api_recognize(name):
+    """首次识别（上传新曲后）：多路识别 + 投票合并 + 唯一解修拍，取质检最优写入 atlas/out123/<曲名>.123。
+    已有人工校对文本（edits/）时拒绝，避免覆盖人工结果——那种情况请用「多路重识别」（只在更优时替换）。"""
+    if name not in piece_names():
+        abort(404)
+    if not os.path.exists(os.path.join(IMAGES, name + '.png')):
+        return jsonify({'error': '没有原图，无法识别'}), 400
+    if os.path.exists(os.path.join(EDITS, name + '.123')):
+        return jsonify({'error': '这首已有人工校对的文本，为避免覆盖请用「多路重识别」'}), 409
+    r = recheck_piece(name, None)
+    if r.get('error'):
+        return jsonify(r), 500
+    best = r['best']
+    os.makedirs(OUT123, exist_ok=True)
+    out = os.path.join(OUT123, name + '.123')
+    with open(out, 'w', encoding='utf-8') as f:
+        f.write(best['text'])
+    return jsonify({'ok': True, 'name': name, 'written': os.path.relpath(out, ROOT),
+                    'results': r['results'],
+                    'best': {k: best[k] for k in ('variant', 'score', 'bad', 'fix_meter', 'fixes') if k in best},
+                    'merged': r.get('merged'), 'autofix': r.get('autofix')})
 
 
 AUTOFIX_DIR = os.path.join(ATLAS, 'autofix')

@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>简谱工作台</title>
+<link rel="icon" href="data:,">   <!-- 不请求 /favicon.ico，避免控制台 404 -->
 <style>
 /* 五线谱 SVG 的音符字形来自 Bravura（SMuFL），页面内联后必须由网页提供字体 */
 @font-face{font-family:'Bravura';src:url('/static/fonts/Bravura.woff2') format('woff2');font-display:block}
@@ -103,9 +104,17 @@ main{flex:1;min-width:0;display:flex;flex-direction:column;min-height:0}
 #score{display:flex;flex-direction:column;gap:10px;min-height:100%}
 #score > svg, #score > .page{background:#fff;border-radius:10px;box-shadow:0 1px 3px rgba(16,24,40,.08);padding:10px 12px}
 #score svg{display:block;width:100%;height:auto}
-#score text.playing{fill:#c62828 !important}
-#score g.staff-chord.playing text{fill:#c62828 !important}
-#score g.staff-chord.playing line{stroke:#c62828 !important}
+/* ---------- 播放光标 ---------- */
+#score text.playing{fill:#ff2d20 !important;font-weight:700}
+#score text.playing.on-dark{fill:#fff !important}
+#score g.staff-chord.playing text{fill:#ff2d20 !important;font-weight:700;stroke:#fff;stroke-width:1.6px;paint-order:stroke}
+#score g.staff-chord.playing line{stroke:#ff2d20 !important;stroke-width:3.4}
+#score .cur-ring{pointer-events:none}
+#score .cur-ring .cr-bg{fill:#ff2d20;opacity:.95}
+#score .cur-ring.st .cr-bg{fill:#ff2d20;opacity:.30}
+#score .cur-ring .cr-halo{fill:none;stroke:#ff2d20;stroke-width:2.4;opacity:.7;
+  transform-box:fill-box;transform-origin:center;animation:curHalo .9s ease-out infinite}
+@keyframes curHalo{0%{opacity:.8;transform:scale(1)}100%{opacity:0;transform:scale(1.4)}}
 .empty-hint{color:var(--sub);font-size:13px;text-align:center;padding:60px 20px}
 .fixbtn{margin-left:4px;border:1px solid var(--line);background:#fff;border-radius:6px;padding:1px 8px;font-size:12px;cursor:pointer}
 .fixbtn:hover{background:var(--accent-bg)}
@@ -158,6 +167,16 @@ main{flex:1;min-width:0;display:flex;flex-direction:column;min-height:0}
 .fixlist{margin:0;padding-left:18px}
 .fixlist li{margin:2px 0;font-size:12.5px}
 .fixlist code{background:#f1f3f5;padding:0 4px;border-radius:4px;font-size:12px}
+/* 上传新曲谱弹窗 */
+.up-drop{border:2px dashed var(--line);border-radius:12px;padding:22px 16px;text-align:center;cursor:pointer;background:#fafbfc;transition:border-color .15s,background .15s}
+.up-drop:hover,.up-drop.over{border-color:var(--accent);background:#f3f7ff}
+.up-drop .link{color:var(--accent);text-decoration:underline;cursor:pointer}
+.up-preview{margin-top:12px;text-align:center}
+.up-preview img{max-width:100%;max-height:220px;border:1px solid var(--line);border-radius:8px;background:#fff}
+.up-row{display:flex;align-items:center;gap:8px;margin-top:12px}
+.up-row input{flex:1;padding:7px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:13px;background:#fafbfc;outline:none}
+.up-row input:focus{border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px var(--accent-ring)}
+.up-msg{margin-top:8px;min-height:18px;color:#c0392b}
 </style>
 </head>
 <body>
@@ -196,7 +215,7 @@ main{flex:1;min-width:0;display:flex;flex-direction:column;min-height:0}
 
 <div class="wrap">
   <aside class="side">
-    <div class="side-head"><span>曲库</span><span class="small" id="count"></span></div>
+    <div class="side-head"><span>曲库</span><span class="small" id="count"></span><span class="spacer"></span><button class="btn sm" id="btnUpload" title="上传一张新的简谱图片，自动多路识别并加入曲库">＋ 上传曲谱</button></div>
     <div class="search"><input id="q" placeholder="搜索曲名…"></div>
     <div id="list"></div>
   </aside>
@@ -276,6 +295,31 @@ main{flex:1;min-width:0;display:flex;flex-direction:column;min-height:0}
   </div>
 </div>
 
+<!-- 上传新曲谱弹窗 -->
+<div class="overlay hide" id="uploadModal">
+  <div class="card" style="width:min(560px,100%)">
+    <div class="card-head"><span>上传新曲谱</span><button class="x" id="upClose">✕</button></div>
+    <div class="card-body">
+      <div class="up-drop" id="upDrop">
+        拖拽简谱图片到这里，或 <span class="link">点击选择</span>
+        <input type="file" id="upFile" accept="image/png,image/jpeg,image/webp,image/bmp" hidden>
+        <div class="small" style="margin-top:6px">支持 PNG / JPG / WebP / BMP，单张 ≤ 25 MB；长边超过 4000px 会自动缩小；手机照片会按拍摄方向摆正</div>
+      </div>
+      <div class="up-preview hide" id="upPreviewWrap">
+        <img id="upPreview" alt="预览">
+        <div class="small" id="upInfo" style="margin-top:6px"></div>
+      </div>
+      <label class="up-row">曲名 <input id="upName" maxlength="60" placeholder="默认取文件名，可修改"></label>
+      <div class="small up-msg" id="upMsg"></div>
+    </div>
+    <div class="card-foot">
+      <span class="small spacer" style="align-self:center">图片存到 atlas/images/，识别结果与渲染产物也都在 atlas/；同名会被拒绝</span>
+      <button class="btn" id="upCancel">取消</button>
+      <button class="btn primary" id="upGo" disabled>上传并识别</button>
+    </div>
+  </div>
+</div>
+
 <!-- 通用确认对话框 -->
 <div class="overlay hide" id="dialog">
   <div class="card">
@@ -321,7 +365,7 @@ async function api(path, opts){
 function setStatus(s){ $('status').textContent = s || ''; }
 function setBusy(b){
   state.busy = b;
-  for (const id of ['btnSave','btnRecheck','btnAutofix','btnSource']) { const el = $(id); if (el) el.disabled = b; }
+  for (const id of ['btnSave','btnRecheck','btnAutofix','btnSource','btnUpload']) { const el = $(id); if (el) el.disabled = b; }
   const play = $('btnPlay'); if (play) play.disabled = b;
 }
 
@@ -453,6 +497,7 @@ async function loadScore(view){
   if (state.scoreLoadedFor === key) return;
   state.scoreLoadedFor = key;
   state.noteEls = []; state.staffEls = []; state.staffMatch = false; state.curEl = null;
+  dropRing();
   const a = state.assets || {};
   const clearActive = () => { state.curEl = null; };
   if (!a.jianpu_svg){ box.innerHTML = '<div class="empty-hint">（还没有可用的曲谱）</div>'; return; }
@@ -503,15 +548,46 @@ async function loadScore(view){
   }
 }
 
+/* 播放光标：跟着当前音符的实心高亮块 + 脉冲光环（放在音符自己那一层，坐标直接用 getBBox） */
+const SVGNS = 'http://www.w3.org/2000/svg';
+function dropRing(){
+  document.querySelectorAll('#score .cur-ring').forEach(n => n.remove());
+  state.curRing = null;
+}
+function ringFor(el, staff){
+  let b;
+  try { b = el.getBBox(); } catch(e){ return false; }
+  const host = el.parentNode;
+  if (!host || !b || !(b.width > 0) || !(b.height > 0)) return false;
+  const padX = staff ? 5 : 3.4, padY = staff ? 5 : 2.6;
+  const w = b.width + padX * 2, h = b.height + padY * 2;
+  const x = b.x - padX, y = b.y - padY, r = Math.min(w, h) * 0.3;
+  const g = document.createElementNS(SVGNS, 'g');
+  g.setAttribute('class', 'cur-ring' + (staff ? ' st' : ''));
+  for (const cls of ['cr-bg', 'cr-halo']){
+    const rc = document.createElementNS(SVGNS, 'rect');
+    rc.setAttribute('class', cls);
+    rc.setAttribute('x', x.toFixed(2)); rc.setAttribute('y', y.toFixed(2));
+    rc.setAttribute('width', w.toFixed(2)); rc.setAttribute('height', h.toFixed(2));
+    rc.setAttribute('rx', r.toFixed(2)); rc.setAttribute('ry', r.toFixed(2));
+    g.appendChild(rc);
+  }
+  host.insertBefore(g, el);      // 垫在音符下面，文字压在块上
+  state.curRing = g;
+  return true;
+}
+
 function setActive(i){
-  if (state.curEl){ state.curEl.classList.remove('playing'); state.curEl = null; }
+  if (state.curEl){ state.curEl.classList.remove('playing', 'on-dark'); state.curEl = null; }
+  dropRing();
   state.curIdx = i;
   if (i < 0) return;
   const items = (state.timeline && state.timeline.items) || [];
   if (!items.length) return;
   const item = items[i];
+  const staff = state.view === 'staff';
   let el = null;
-  if (state.view === 'staff'){
+  if (staff){
     const els = state.staffEls || [];
     if (!els.length) return;
     if (state.staffMatch && item && item.vi != null && els[item.vi]) el = els[item.vi];
@@ -524,6 +600,7 @@ function setActive(i){
   }
   if (!el) return;
   el.classList.add('playing');
+  if (ringFor(el, staff) && !staff) el.classList.add('on-dark');   // 简谱：底块垫上了才把字变白（白底白字看不见）；五线谱保持红字
   state.curEl = el;
   const wrap = el.closest('.score-wrap');
   if (wrap){
@@ -741,6 +818,7 @@ document.addEventListener('keydown', e => {
   if (e.key === 'Escape'){
     if (!$('dialog').classList.contains('hide')) closeDialog(false);
     else if (!$('sourceModal').classList.contains('hide')) closeSourceModal();
+    else if (!$('uploadModal').classList.contains('hide')) closeUploadModal();
     else closeExportMenu();
   }
 });
@@ -910,6 +988,88 @@ $('inst').onchange = async () => {
     closeOverlay();
     setStatus('换音色失败：' + e.message);
   } finally { setBusy(false); }
+};
+
+/* ---------- 上传新曲谱（存图 → 多路识别 → 加入曲库 → 自动生成） ---------- */
+let upFileObj = null;
+const UP_MAX = 25 * 1024 * 1024;
+function openUploadModal(){
+  if (state.busy) return;
+  upFileObj = null;
+  $('upFile').value = ''; $('upName').value = ''; $('upMsg').textContent = '';
+  $('upPreviewWrap').classList.add('hide'); $('upGo').disabled = true;
+  $('uploadModal').classList.remove('hide');
+}
+function closeUploadModal(){ $('uploadModal').classList.add('hide'); }
+function setUpFile(f){
+  if (!f) return;
+  const okType = /^image\//.test(f.type || '') || /\.(png|jpe?g|webp|bmp)$/i.test(f.name || '');
+  if (!okType){ $('upMsg').textContent = '请选择图片文件（PNG / JPG / WebP / BMP）'; $('upGo').disabled = true; return; }
+  if (f.size > UP_MAX){ $('upMsg').textContent = '图片太大（上限 25 MB）'; $('upGo').disabled = true; return; }
+  upFileObj = f;
+  $('upMsg').textContent = '';
+  if (!$('upName').value.trim()) $('upName').value = (f.name || '').replace(/\.[^.]+$/, '').slice(0, 60);
+  $('upPreview').src = URL.createObjectURL(f);
+  $('upInfo').textContent = (f.name || '') + ' · ' + (f.size / 1048576).toFixed(2) + ' MB';
+  $('upPreviewWrap').classList.remove('hide');
+  $('upGo').disabled = false;
+}
+$('btnUpload').onclick = openUploadModal;
+$('upClose').onclick = closeUploadModal;
+$('upCancel').onclick = closeUploadModal;
+$('uploadModal').addEventListener('mousedown', e => { if (e.target === $('uploadModal')) closeUploadModal(); });
+$('upFile').onchange = e => setUpFile(e.target.files && e.target.files[0]);
+$('upDrop').onclick = e => { if (e.target !== $('upFile')) $('upFile').click(); };   // 防止 input 的 click 冒泡回来造成递归
+$('upDrop').ondragover = e => { e.preventDefault(); $('upDrop').classList.add('over'); };
+$('upDrop').ondragleave = () => $('upDrop').classList.remove('over');
+$('upDrop').ondrop = e => { e.preventDefault(); $('upDrop').classList.remove('over'); setUpFile(e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]); };
+
+$('upGo').onclick = async () => {
+  if (!upFileObj || state.busy) return;
+  const fd = new FormData();
+  fd.append('file', upFileObj);
+  fd.append('name', $('upName').value.trim());      // 始终显式传曲名（空串也会被服务端拒绝）
+  $('upGo').disabled = true; $('upMsg').textContent = '上传中…';
+  let up;
+  try {
+    const r = await fetch('/api/upload', { method: 'POST', body: fd });
+    up = await r.json().catch(() => ({}));
+    if (!r.ok){ $('upMsg').textContent = up.error || ('上传失败 ' + r.status); $('upGo').disabled = false; return; }
+  } catch(e){
+    $('upMsg').textContent = '上传失败：' + (e && e.message || e); $('upGo').disabled = false; return;
+  }
+  closeUploadModal();
+  await loadList();
+  await selectPiece(up.name);                        // 选中并显示原图（此时还没有文本）
+  const steps = ['预处理并多路识别（约 6 路）', '逐小节对齐 + 投票合并', '唯一解自动修拍候选', '质检打分择优', '生成电子曲谱与音频'];
+  openOverlay('正在识别新曲谱：' + up.name, {
+    steps, indeterminate: true, stage: steps[0],
+    pseudo: (elapsed, mark) => {
+      const s = elapsed / 1000;
+      const idx = s < 25 ? 0 : s < 50 ? 1 : s < 75 ? 2 : 3;
+      $('ovStage').textContent = steps[idx] + '…';
+      mark(idx);
+    }
+  });
+  setBusy(true);
+  let rec;
+  try {
+    const r = await fetch('/api/piece/' + encodeURIComponent(up.name) + '/recognize', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}'
+    });
+    rec = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(rec.error || ('识别失败 ' + r.status));
+  } catch(e){
+    closeOverlay(); setBusy(false);
+    setStatus('识别失败：' + (e && e.message || e) + '（图片已保存，可稍后点「多路重识别」重试）');
+    return;
+  }
+  closeOverlay(); setBusy(false);
+  await loadList();
+  await selectPiece(up.name);                        // 现在有文本了 → 自动走「正在生成电子曲谱」并出音频
+  const rs = (rec.results || []).map(x => x.variant + ' ' + x.bad).join(' / ');
+  setStatus('新曲谱「' + up.name + '」识别完成：采用 ' + (rec.best && rec.best.variant) +
+            '（拍数异常 ' + (rec.best && rec.best.bad) + '；各路：' + rs + '）');
 };
 
 /* ---------- 缩放 ---------- */

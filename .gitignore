@@ -27,3 +27,6 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# 超过 GitHub 单文件 100 MB 限制，暂时不跟踪（本地保留）
+atlas/renders/月下的凤尾竹.wav
