@@ -1,0 +1,2144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 3.1 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="3.1">
+  <work>
+    <work-title>我的祖国</work-title>
+  </work>
+  <identification>
+    <creator type="lyricist">乔羽词</creator>
+    <creator type="composer">刘炽曲</creator>
+    <encoding>
+      <software>Dolce</software>
+    </encoding>
+  </identification>
+  <defaults>
+    <scaling>
+      <millimeters>7</millimeters>
+      <tenths>40</tenths>
+    </scaling>
+    <page-layout>
+      <page-height>1697</page-height>
+      <page-width>1200</page-width>
+      <page-margins type="both">
+        <left-margin>85</left-margin>
+        <right-margin>85</right-margin>
+        <top-margin>85</top-margin>
+        <bottom-margin>85</bottom-margin>
+      </page-margins>
+    </page-layout>
+    <system-layout>
+      <system-margins>
+        <left-margin>0</left-margin>
+        <right-margin>0</right-margin>
+      </system-margins>
+    </system-layout>
+  </defaults>
+  <credit page="1">
+    <credit-type>title</credit-type>
+    <credit-words default-x="600" default-y="1563.7" justify="center" font-size="20">我的祖国</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>subtitle</credit-type>
+    <credit-words default-x="600" default-y="1518.7" justify="center" font-size="11">故事影片《上甘岭》插曲</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>lyricist</credit-type>
+    <credit-words default-x="1115" default-y="1489.9" justify="right" font-size="11">乔羽词</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-type>composer</credit-type>
+    <credit-words default-x="1115" default-y="1461.1" justify="right" font-size="11">刘炽曲</credit-words>
+  </credit>
+  <credit page="1">
+    <credit-words default-x="1115" default-y="1432.2" justify="right" font-size="11">稍慢 优美、亲切地</credit-words>
+  </credit>
+  <part-list>
+    <score-part id="P1">
+      <part-name print-object="no"/>
+    </score-part>
+  </part-list>
+  <part id="P1">
+    <measure number="1" width="339.6">
+      <print>
+        <system-layout>
+          <top-system-distance>232.1</top-system-distance>
+        </system-layout>
+      </print>
+      <attributes>
+        <divisions>48</divisions>
+        <key>
+          <fifths>-1</fifths>
+        </key>
+        <time>
+          <beats>4</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note default-x="93">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-93">
+          <text>1.一</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>2.姑</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>3.好</text>
+        </lyric>
+      </note>
+      <note default-x="131.7">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-93">
+          <text>条</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>娘</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>山</text>
+        </lyric>
+      </note>
+      <note default-x="170.4">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>大</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>好</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>好</text>
+        </lyric>
+      </note>
+      <note default-x="209.1">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="241.9">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>72</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>河</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>像</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>水</text>
+        </lyric>
+      </note>
+      <note default-x="298.9">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+    </measure>
+    <measure number="2" width="213">
+      <note default-x="13">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>波</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>花</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>好</text>
+        </lyric>
+      </note>
+      <note default-x="48.2">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="77.9">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>浪</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>一</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>地</text>
+        </lyric>
+      </note>
+      <note default-x="113">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+          <ornaments>
+            <inverted-mordent/>
+          </ornaments>
+        </notations>
+      </note>
+      <note default-x="142.8">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-93">
+          <text>宽，</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>样，</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>方，</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="3" width="264.4">
+      <note default-x="13">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-93">
+          <text>风</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>小</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>条</text>
+        </lyric>
+      </note>
+      <note default-x="61.7">
+        <grace/>
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+      </note>
+      <note default-x="89.7">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>吹</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>伙</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>条</text>
+        </lyric>
+      </note>
+      <note default-x="124.1">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="153.2">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>稻</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>心</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>大</text>
+        </lyric>
+      </note>
+      <note default-x="187.6">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="216.7">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-93">
+          <text>花</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>胸</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>路</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="4" width="213">
+      <note default-x="13">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>香</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>多</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>都</text>
+        </lyric>
+      </note>
+      <note default-x="48.2">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="77.9">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>两</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>宽</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>宽</text>
+        </lyric>
+      </note>
+      <note default-x="113">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="142.8">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-93">
+          <text>岸；</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>广；</text>
+        </lyric>
+        <lyric number="3" default-y="-137">
+          <text>畅；</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="5" width="373.3">
+      <print new-system="yes">
+        <system-layout>
+          <system-distance>148.7</system-distance>
+        </system-layout>
+      </print>
+      <note default-x="76">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-98">
+          <text>我</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>为</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>朋</text>
+        </lyric>
+      </note>
+      <note default-x="119.2">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-98">
+          <text>家</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>了</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>友</text>
+        </lyric>
+      </note>
+      <note default-x="162.5">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-98">
+          <text>就</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>开</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>来</text>
+        </lyric>
+      </note>
+      <note default-x="205.7">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="242.3">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-98">
+          <text>在</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>辟</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>了</text>
+        </lyric>
+      </note>
+      <note default-x="292.1">
+        <pitch>
+          <step>C</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="328.7">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+    </measure>
+    <measure number="6" width="267">
+      <note default-x="13">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-98">
+          <text>岸</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>新</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>有</text>
+        </lyric>
+      </note>
+      <note default-x="52">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="85">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-98">
+          <text>上</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>大</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>好</text>
+        </lyric>
+      </note>
+      <note default-x="124">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="157">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>72</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-98">
+          <text>住，</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>地，</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>酒、</text>
+        </lyric>
+      </note>
+      <note default-x="226">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+    </measure>
+    <measure number="7" width="389.7">
+      <note default-x="13">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-98">
+          <text>听</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>唤</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>若</text>
+        </lyric>
+      </note>
+      <note default-x="56.5">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-98">
+          <text>惯</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>醒</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>是</text>
+        </lyric>
+      </note>
+      <note default-x="94.3">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>up</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">backward hook</beam>
+        <lyric number="1" default-y="-98">
+          <text>了</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>了</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>那</text>
+        </lyric>
+      </note>
+      <note default-x="132">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-98">
+          <text>艄</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>沉</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>豺</text>
+        </lyric>
+      </note>
+      <note default-x="169.8">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <lyric number="1" default-y="-98">
+          <text>公</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>睡</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>狼</text>
+        </lyric>
+      </note>
+      <note default-x="207.5">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">end</beam>
+        <lyric number="1" default-y="-98">
+          <text>的</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>的</text>
+        </lyric>
+      </note>
+      <note default-x="245.2">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-98">
+          <text>号</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>高</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>来</text>
+        </lyric>
+      </note>
+      <note default-x="283">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <slur type="stop" number="1"/>
+          <ornaments>
+            <mordent/>
+          </ornaments>
+        </notations>
+      </note>
+      <note default-x="314.9">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-98">
+          <text>子，</text>
+        </lyric>
+        <lyric number="2" default-y="-120">
+          <text>山，</text>
+        </lyric>
+        <lyric number="3" default-y="-142">
+          <text>了，</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="8" width="503.2">
+      <print new-system="yes">
+        <system-layout>
+          <system-distance>163</system-distance>
+        </system-layout>
+      </print>
+      <note default-x="76">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-88">
+          <text>看</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>让</text>
+        </lyric>
+        <lyric number="3" default-y="-132">
+          <text>迎</text>
+        </lyric>
+      </note>
+      <note default-x="132.1">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+        <lyric number="2" default-y="-110">
+          <text>那</text>
+        </lyric>
+        <lyric number="3" default-y="-132">
+          <text>接</text>
+        </lyric>
+      </note>
+      <note default-x="188.2">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-88">
+          <text>惯</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>河</text>
+        </lyric>
+        <lyric number="3" default-y="-132">
+          <text>它</text>
+        </lyric>
+      </note>
+      <note default-x="244.3">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-88">
+          <text>了</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>流</text>
+        </lyric>
+        <lyric number="3" default-y="-132">
+          <text>的</text>
+        </lyric>
+      </note>
+      <note default-x="300.4">
+        <pitch>
+          <step>B</step>
+          <alter>-1</alter>
+          <octave>4</octave>
+        </pitch>
+        <duration>72</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <lyric number="1" default-y="-88">
+          <text>船</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>改</text>
+        </lyric>
+        <lyric number="3" default-y="-132">
+          <text>有</text>
+        </lyric>
+      </note>
+      <note default-x="383">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <beam number="2">begin</beam>
+        <lyric number="1" default-y="-88">
+          <text>上</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>变</text>
+        </lyric>
+      </note>
+      <note default-x="439.1">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <lyric number="1" default-y="-88">
+          <text>的</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>了</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="9" width="290.7">
+      <note default-x="13">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>36</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <dot/>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-88">
+          <text>广</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>模</text>
+        </lyric>
+        <lyric number="3" default-y="-132">
+          <text>猎</text>
+        </lyric>
+      </note>
+      <note default-x="63.8">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">backward hook</beam>
+        <notations>
+          <ornaments>
+            <inverted-mordent/>
+          </ornaments>
+        </notations>
+      </note>
+      <note default-x="106.8">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="149.8">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="192.8">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>96</duration>
+        <tie type="start"/>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <notations>
+          <tied type="start" number="1"/>
+        </notations>
+        <lyric number="1" default-y="-88">
+          <text>帆。</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>样。</text>
+        </lyric>
+        <lyric number="3" default-y="-132">
+          <text>枪。</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="10" width="236.1">
+      <attributes>
+        <time>
+          <beats>2</beats>
+          <beat-type>4</beat-type>
+        </time>
+      </attributes>
+      <note default-x="46">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <tie type="stop"/>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <notations>
+          <tied type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="87.7">
+        <rest/>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+      </note>
+      <note default-x="129.5">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-88">
+          <text>这</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>这</text>
+        </lyric>
+        <lyric number="3" default-y="-132">
+          <text>这</text>
+        </lyric>
+      </note>
+      <note default-x="178.8">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-88">
+          <text>是</text>
+        </lyric>
+        <lyric number="2" default-y="-110">
+          <text>是</text>
+        </lyric>
+        <lyric number="3" default-y="-132">
+          <text>是</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="11" width="394.7">
+      <print new-system="yes">
+        <system-layout>
+          <system-distance>142.4</system-distance>
+        </system-layout>
+      </print>
+      <note default-x="76">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-83">
+          <text>美</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>英</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>强</text>
+        </lyric>
+      </note>
+      <note default-x="200.2">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>72</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <lyric number="1" default-y="-83">
+          <text>丽</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>雄</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>大</text>
+        </lyric>
+      </note>
+      <note default-x="304.8">
+        <pitch>
+          <step>F</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-83">
+          <text>的</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>的</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>的</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="12" width="313.9">
+      <note default-x="13">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>36</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <dot/>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-83">
+          <text>祖</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>祖</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>祖</text>
+        </lyric>
+      </note>
+      <note default-x="68.2">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+      </note>
+      <note default-x="114.9">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+      </note>
+      <note default-x="161.6">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="208.3">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-83">
+          <text>国，</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>国，</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>国，</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="13" width="321.3">
+      <note default-x="13">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-83">
+          <text>是</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>是</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>是</text>
+        </lyric>
+      </note>
+      <note default-x="76.5">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-83">
+          <text>我</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>我</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>我</text>
+        </lyric>
+      </note>
+      <note default-x="139.9">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-83">
+          <text>生</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>生</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>生</text>
+        </lyric>
+      </note>
+      <note default-x="203.4">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>36</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <dot/>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-83">
+          <text>长</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>长</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>长</text>
+        </lyric>
+      </note>
+      <note default-x="258.3">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">backward hook</beam>
+        <lyric number="1" default-y="-83">
+          <text>的</text>
+        </lyric>
+        <lyric number="2" default-y="-105">
+          <text>的</text>
+        </lyric>
+        <lyric number="3" default-y="-127">
+          <text>的</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="14" width="367.1">
+      <print new-system="yes">
+        <system-layout>
+          <system-distance>173.1</system-distance>
+        </system-layout>
+      </print>
+      <note default-x="76">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-109">
+          <text>地</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>地</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>地</text>
+        </lyric>
+      </note>
+      <note default-x="126.4">
+        <pitch>
+          <step>D</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+      </note>
+      <note default-x="169.1">
+        <pitch>
+          <step>F</step>
+          <octave>3</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+      </note>
+      <note default-x="227.2">
+        <pitch>
+          <step>G</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>up</stem>
+        <notations>
+          <slur type="stop" number="1"/>
+          <ornaments>
+            <inverted-mordent/>
+          </ornaments>
+        </notations>
+      </note>
+      <note default-x="269.9">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>96</duration>
+        <voice>1</voice>
+        <type>half</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-109">
+          <text>方，</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>方，</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>方，</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="15" width="292.5">
+      <note default-x="13">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-109">
+          <text>在</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>在</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>在</text>
+        </lyric>
+      </note>
+      <note default-x="62.7">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-109">
+          <text>这</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>这</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>这</text>
+        </lyric>
+      </note>
+      <note default-x="105.7">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-109">
+          <text>片</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>片</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>片</text>
+        </lyric>
+      </note>
+      <note default-x="148.7">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-109">
+          <text>辽</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>古</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>温</text>
+        </lyric>
+      </note>
+      <note default-x="198.4">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-109">
+          <text>阔</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>老</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>暖</text>
+        </lyric>
+      </note>
+      <note default-x="241.4">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-109">
+          <text>的</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>的</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>的</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="16" width="265.6">
+      <note default-x="13">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-109">
+          <text>土</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>土</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>土</text>
+        </lyric>
+      </note>
+      <note default-x="63.3">
+        <pitch>
+          <step>A</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-109">
+          <text>地</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>地</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>地</text>
+        </lyric>
+      </note>
+      <note default-x="106.8">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+      <note default-x="143.7">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>72</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>down</stem>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-109">
+          <text>上，</text>
+        </lyric>
+        <lyric number="2" default-y="-131">
+          <text>上，</text>
+        </lyric>
+        <lyric number="3" default-y="-153">
+          <text>上，</text>
+        </lyric>
+      </note>
+      <note default-x="220.8">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+    </measure>
+    <measure number="17" width="104.8">
+      <barline location="left">
+        <ending number="1" type="start">1</ending>
+      </barline>
+      <note default-x="13">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>72</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <dot/>
+        <stem>up</stem>
+      </note>
+      <barline location="right">
+        <bar-style>none</bar-style>
+      </barline>
+    </measure>
+    <measure number="X1" implicit="yes" width="390.2">
+      <print new-system="yes">
+        <system-layout>
+          <system-distance>192.7</system-distance>
+        </system-layout>
+      </print>
+      <note default-x="76">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <lyric number="1" default-y="-93">
+          <text>到</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>到</text>
+        </lyric>
+      </note>
+      <note default-x="110">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>48</duration>
+        <voice>1</voice>
+        <type>quarter</type>
+        <stem>up</stem>
+        <lyric number="1" default-y="-93">
+          <text>处</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>处</text>
+        </lyric>
+      </note>
+      <note default-x="149.3">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-93">
+          <text>都</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>都</text>
+        </lyric>
+      </note>
+      <note default-x="183.3">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-93">
+          <text>有</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>有</text>
+        </lyric>
+      </note>
+      <note default-x="217.3">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-93">
+          <text>明</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>青</text>
+        </lyric>
+      </note>
+      <note default-x="251.4">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
+        <lyric number="1" default-y="-93">
+          <text>媚</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>春</text>
+        </lyric>
+      </note>
+      <note default-x="285.4">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <lyric number="1" default-y="-93">
+          <text>的</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>的</text>
+        </lyric>
+      </note>
+      <note default-x="319.4">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>风</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>力</text>
+        </lyric>
+      </note>
+      <note default-x="353.4">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+      </note>
+    </measure>
+    <measure number="18" width="140.2">
+      <note default-x="13">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1" default-y="-93">
+          <text>光。</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>量。</text>
+        </lyric>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+        <ending number="1" type="discontinue">1</ending>
+        <repeat direction="backward"/>
+      </barline>
+    </measure>
+    <measure number="19" width="359.4">
+      <note default-x="13">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-93">
+          <text>到</text>
+        </lyric>
+      </note>
+      <note default-x="44.9">
+        <pitch>
+          <step>E</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-93">
+          <text>处</text>
+        </lyric>
+      </note>
+      <note default-x="76.8">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-93">
+          <text>都</text>
+        </lyric>
+      </note>
+      <note default-x="108.8">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <lyric number="1" default-y="-93">
+          <text>有</text>
+        </lyric>
+      </note>
+      <note default-x="140.7">
+        <pitch>
+          <step>A</step>
+          <octave>4</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <lyric number="1" default-y="-93">
+          <text>和</text>
+        </lyric>
+      </note>
+      <note default-x="172.6">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">continue</beam>
+        <beam number="2">begin</beam>
+        <lyric number="1" default-y="-93">
+          <text>平</text>
+        </lyric>
+      </note>
+      <note default-x="204.5">
+        <pitch>
+          <step>C</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>12</duration>
+        <voice>1</voice>
+        <type>16th</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <beam number="2">end</beam>
+        <lyric number="1" default-y="-93">
+          <text>的</text>
+        </lyric>
+      </note>
+      <note default-x="236.5">
+        <pitch>
+          <step>D</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">begin</beam>
+        <notations>
+          <slur type="start" number="1" placement="above"/>
+        </notations>
+        <lyric number="1" default-y="-93">
+          <text>阳</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>ermou</text>
+        </lyric>
+      </note>
+      <note default-x="319.5">
+        <pitch>
+          <step>G</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>24</duration>
+        <voice>1</voice>
+        <type>eighth</type>
+        <stem>down</stem>
+        <beam number="1">end</beam>
+        <notations>
+          <slur type="stop" number="1"/>
+        </notations>
+        <lyric number="2" default-y="-115">
+          <text>整</text>
+        </lyric>
+      </note>
+    </measure>
+    <measure number="20" width="140.2">
+      <note default-x="13">
+        <pitch>
+          <step>F</step>
+          <octave>5</octave>
+        </pitch>
+        <duration>192</duration>
+        <voice>1</voice>
+        <type>whole</type>
+        <lyric number="1" default-y="-93">
+          <text>光。</text>
+        </lyric>
+        <lyric number="2" default-y="-115">
+          <text>理</text>
+        </lyric>
+      </note>
+      <barline location="right">
+        <bar-style>light-heavy</bar-style>
+      </barline>
+    </measure>
+  </part>
+</score-partwise>

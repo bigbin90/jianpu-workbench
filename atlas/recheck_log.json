@@ -1,0 +1,6718 @@
+{
+ "小小": {
+  "done": true,
+  "sec": 95,
+  "current_score": 25,
+  "improved": true,
+  "best": {
+   "variant": "合并+修拍",
+   "score": 14,
+   "bad": 14,
+   "fix_meter": null,
+   "fixes": 3
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 18,
+   "nominal": 3.0,
+   "pickup": 1,
+   "ref": "x2",
+   "replaced": 18,
+   "slots": 58
+  },
+  "autofix": [
+   {
+    "ambiguous": 23,
+    "fixes": 1,
+    "score": 33,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 20,
+    "fixes": 1,
+    "score": 36,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 14,
+    "fixes": 4,
+    "score": 21,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 22,
+    "fixes": 3,
+    "score": 39,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 24,
+    "fixes": 1,
+    "score": 35,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 22,
+    "fixes": 1,
+    "score": 35,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 6,
+    "fixes": 3,
+    "score": 14,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 32,
+    "bad": 57,
+    "meter": "4/4",
+    "measures": 57
+   },
+   {
+    "variant": "sharp",
+    "score": 35,
+    "bad": 56,
+    "meter": "4/4",
+    "measures": 57
+   },
+   {
+    "variant": "x2",
+    "score": 25,
+    "bad": 25,
+    "meter": "3/4",
+    "measures": 58
+   },
+   {
+    "variant": "sharp2x",
+    "score": 39,
+    "bad": 57,
+    "meter": "4/4",
+    "measures": 58
+   },
+   {
+    "variant": "x15",
+    "score": 34,
+    "bad": 56,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "a1400",
+    "score": 34,
+    "bad": 54,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "合并",
+    "score": 17,
+    "bad": 17,
+    "meter": "3/4",
+    "measures": 58
+   },
+   {
+    "variant": "base+修拍",
+    "score": 33,
+    "bad": 56,
+    "meter": "4/4",
+    "measures": 57,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 36,
+    "bad": 55,
+    "meter": "4/4",
+    "measures": 57,
+    "fixes": 1
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 21,
+    "bad": 21,
+    "meter": "3/4",
+    "measures": 58,
+    "fixes": 4
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 39,
+    "bad": 54,
+    "meter": "4/4",
+    "measures": 58,
+    "fixes": 3
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 35,
+    "bad": 55,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 1
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 35,
+    "bad": 53,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 1
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 14,
+    "bad": 14,
+    "meter": "3/4",
+    "measures": 58,
+    "fixes": 3
+   }
+  ],
+  "written": true
+ },
+ "英雄": {
+  "done": true,
+  "sec": 92,
+  "current_score": 22,
+  "improved": false,
+  "best": {
+   "variant": "base",
+   "score": 22,
+   "bad": 37,
+   "fix_meter": "2/4",
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 21,
+   "nominal": 2.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 1,
+   "slots": 55
+  },
+  "autofix": [
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 24,
+    "variant": "sharp+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 22,
+    "bad": 37,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "sharp",
+    "score": 24,
+    "bad": 40,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "x2",
+    "score": 23,
+    "bad": 36,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "sharp2x",
+    "score": 23,
+    "bad": 36,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "x15",
+    "score": 23,
+    "bad": 37,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "a1400",
+    "score": 23,
+    "bad": 37,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "合并",
+    "score": 22,
+    "bad": 37,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 24,
+    "bad": 39,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 1
+   }
+  ]
+ },
+ "春江花月夜": {
+  "done": true,
+  "sec": 244,
+  "current_score": 33,
+  "improved": true,
+  "best": {
+   "variant": "合并+修拍",
+   "score": 4,
+   "bad": 4,
+   "fix_meter": null,
+   "fixes": 2
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 6,
+   "nominal": 2.0,
+   "pickup": 1,
+   "ref": "a1400",
+   "replaced": 33,
+   "slots": 176
+  },
+  "autofix": [
+   {
+    "ambiguous": 4,
+    "fixes": 12,
+    "score": 21,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 12,
+    "score": 26,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 4,
+    "score": 13,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 11,
+    "fixes": 12,
+    "score": 39,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 4,
+    "score": 15,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 3,
+    "score": 6,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 2,
+    "score": 4,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 33,
+    "bad": 33,
+    "meter": "2/4",
+    "measures": 175
+   },
+   {
+    "variant": "sharp",
+    "score": 38,
+    "bad": 38,
+    "meter": "2/4",
+    "measures": 176
+   },
+   {
+    "variant": "x2",
+    "score": 17,
+    "bad": 17,
+    "meter": "2/4",
+    "measures": 169
+   },
+   {
+    "variant": "sharp2x",
+    "score": 51,
+    "bad": 51,
+    "meter": "2/4",
+    "measures": 168
+   },
+   {
+    "variant": "x15",
+    "score": 19,
+    "bad": 19,
+    "meter": "2/4",
+    "measures": 176
+   },
+   {
+    "variant": "a1400",
+    "score": 9,
+    "bad": 9,
+    "meter": "2/4",
+    "measures": 176
+   },
+   {
+    "variant": "合并",
+    "score": 6,
+    "bad": 6,
+    "meter": "2/4",
+    "measures": 176
+   },
+   {
+    "variant": "base+修拍",
+    "score": 21,
+    "bad": 21,
+    "meter": "2/4",
+    "measures": 175,
+    "fixes": 12
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 26,
+    "bad": 26,
+    "meter": "2/4",
+    "measures": 176,
+    "fixes": 12
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 13,
+    "bad": 13,
+    "meter": "2/4",
+    "measures": 169,
+    "fixes": 4
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 39,
+    "bad": 39,
+    "meter": "2/4",
+    "measures": 168,
+    "fixes": 12
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 15,
+    "bad": 15,
+    "meter": "2/4",
+    "measures": 176,
+    "fixes": 4
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 6,
+    "bad": 6,
+    "meter": "2/4",
+    "measures": 176,
+    "fixes": 3
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "2/4",
+    "measures": 176,
+    "fixes": 2
+   }
+  ],
+  "written": true
+ },
+ "白狐": {
+  "done": true,
+  "sec": 119,
+  "current_score": 28,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 5,
+   "bad": 5,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 5,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "x15",
+   "replaced": 11,
+   "slots": 74
+  },
+  "autofix": [
+   {
+    "ambiguous": 13,
+    "fixes": 4,
+    "score": 24,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 14,
+    "fixes": 10,
+    "score": 36,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 1,
+    "score": 68,
+    "variant": "sharp2x+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 28,
+    "bad": 28,
+    "meter": "4/4",
+    "measures": 73
+   },
+   {
+    "variant": "sharp",
+    "score": 46,
+    "bad": 46,
+    "meter": "4/4",
+    "measures": 73
+   },
+   {
+    "variant": "x2",
+    "score": 39,
+    "bad": 39,
+    "meter": "4/4",
+    "measures": 74
+   },
+   {
+    "variant": "sharp2x",
+    "score": 69,
+    "bad": 69,
+    "meter": "4/4",
+    "measures": 74
+   },
+   {
+    "variant": "x15",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 74
+   },
+   {
+    "variant": "a1400",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 74
+   },
+   {
+    "variant": "合并",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 74
+   },
+   {
+    "variant": "base+修拍",
+    "score": 24,
+    "bad": 24,
+    "meter": "4/4",
+    "measures": 73,
+    "fixes": 4
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 36,
+    "bad": 36,
+    "meter": "4/4",
+    "measures": 73,
+    "fixes": 10
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 68,
+    "bad": 68,
+    "meter": "4/4",
+    "measures": 74,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "朱砂泪": {
+  "done": true,
+  "sec": 94,
+  "current_score": 26,
+  "improved": true,
+  "best": {
+   "variant": "合并+修拍",
+   "score": 12,
+   "bad": 12,
+   "fix_meter": null,
+   "fixes": 2
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 14,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 11,
+   "slots": 39
+  },
+  "autofix": [
+   {
+    "ambiguous": 7,
+    "fixes": 4,
+    "score": 22,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 4,
+    "score": 21,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 6,
+    "fixes": 5,
+    "score": 21,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 3,
+    "score": 13,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 5,
+    "score": 22,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 6,
+    "fixes": 5,
+    "score": 21,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 12,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 26,
+    "bad": 26,
+    "meter": "4/4",
+    "measures": 38
+   },
+   {
+    "variant": "sharp",
+    "score": 25,
+    "bad": 25,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "x2",
+    "score": 26,
+    "bad": 26,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "sharp2x",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "x15",
+    "score": 27,
+    "bad": 27,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "a1400",
+    "score": 26,
+    "bad": 26,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "合并",
+    "score": 14,
+    "bad": 14,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "base+修拍",
+    "score": 22,
+    "bad": 22,
+    "meter": "4/4",
+    "measures": 38,
+    "fixes": 4
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 21,
+    "bad": 21,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 4
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 21,
+    "bad": 21,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 5
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 13,
+    "bad": 13,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 3
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 22,
+    "bad": 22,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 5
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 21,
+    "bad": 21,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 5
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 12,
+    "bad": 12,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 2
+   }
+  ],
+  "written": true
+ },
+ "欢乐斗地主": {
+  "done": true,
+  "sec": 81,
+  "current_score": 25,
+  "improved": true,
+  "best": {
+   "variant": "合并+修拍",
+   "score": 5,
+   "bad": 5,
+   "fix_meter": null,
+   "fixes": 3
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 8,
+   "nominal": 4.0,
+   "pickup": 1,
+   "ref": "sharp",
+   "replaced": 12,
+   "slots": 23
+  },
+  "autofix": [
+   {
+    "ambiguous": 8,
+    "fixes": 5,
+    "score": 20,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 9,
+    "fixes": 4,
+    "score": 14,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 13,
+    "fixes": 5,
+    "score": 30,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 8,
+    "fixes": 2,
+    "score": 34,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 12,
+    "fixes": 2,
+    "score": 21,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 14,
+    "fixes": 6,
+    "score": 24,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 3,
+    "score": 5,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 25,
+    "bad": 25,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "sharp",
+    "score": 18,
+    "bad": 18,
+    "meter": "4/4",
+    "measures": 23
+   },
+   {
+    "variant": "x2",
+    "score": 35,
+    "bad": 35,
+    "meter": "4/4",
+    "measures": 45
+   },
+   {
+    "variant": "sharp2x",
+    "score": 36,
+    "bad": 36,
+    "meter": "4/4",
+    "measures": 47
+   },
+   {
+    "variant": "x15",
+    "score": 23,
+    "bad": 23,
+    "meter": "4/4",
+    "measures": 33
+   },
+   {
+    "variant": "a1400",
+    "score": 30,
+    "bad": 30,
+    "meter": "4/4",
+    "measures": 43
+   },
+   {
+    "variant": "合并",
+    "score": 8,
+    "bad": 8,
+    "meter": "4/4",
+    "measures": 23
+   },
+   {
+    "variant": "base+修拍",
+    "score": 20,
+    "bad": 20,
+    "meter": "4/4",
+    "measures": 32,
+    "fixes": 5
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 14,
+    "bad": 14,
+    "meter": "4/4",
+    "measures": 23,
+    "fixes": 4
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 30,
+    "bad": 30,
+    "meter": "4/4",
+    "measures": 45,
+    "fixes": 5
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 34,
+    "bad": 34,
+    "meter": "4/4",
+    "measures": 47,
+    "fixes": 2
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 21,
+    "bad": 21,
+    "meter": "4/4",
+    "measures": 33,
+    "fixes": 2
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 24,
+    "bad": 24,
+    "meter": "4/4",
+    "measures": 43,
+    "fixes": 6
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 23,
+    "fixes": 3
+   }
+  ],
+  "written": true
+ },
+ "牧羊曲": {
+  "done": true,
+  "sec": 74,
+  "current_score": 11,
+  "improved": true,
+  "best": {
+   "variant": "x2",
+   "score": 9,
+   "bad": 9,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 9,
+   "nominal": 4.0,
+   "pickup": 2,
+   "ref": "x2",
+   "replaced": 4,
+   "slots": 34
+  },
+  "autofix": [],
+  "results": [
+   {
+    "variant": "base",
+    "score": 11,
+    "bad": 24,
+    "meter": "2/4",
+    "measures": 34
+   },
+   {
+    "variant": "sharp",
+    "score": 12,
+    "bad": 23,
+    "meter": "2/4",
+    "measures": 34
+   },
+   {
+    "variant": "x2",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "sharp2x",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "x15",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "a1400",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "合并",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 34
+   }
+  ],
+  "written": true
+ },
+ "水手": {
+  "done": true,
+  "sec": 147,
+  "current_score": 22,
+  "improved": true,
+  "best": {
+   "variant": "合并+修拍",
+   "score": 6,
+   "bad": 6,
+   "fix_meter": null,
+   "fixes": 1
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 7,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "a1400",
+   "replaced": 8,
+   "slots": 55
+  },
+  "autofix": [
+   {
+    "ambiguous": 7,
+    "fixes": 3,
+    "score": 19,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 5,
+    "fixes": 3,
+    "score": 15,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 5,
+    "fixes": 2,
+    "score": 14,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 3,
+    "score": 11,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 14,
+    "fixes": 4,
+    "score": 24,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 2,
+    "score": 11,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 6,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 22,
+    "bad": 22,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "sharp",
+    "score": 18,
+    "bad": 18,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "x2",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 54
+   },
+   {
+    "variant": "sharp2x",
+    "score": 14,
+    "bad": 14,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "x15",
+    "score": 28,
+    "bad": 28,
+    "meter": "4/4",
+    "measures": 54
+   },
+   {
+    "variant": "a1400",
+    "score": 13,
+    "bad": 13,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "合并",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "base+修拍",
+    "score": 19,
+    "bad": 19,
+    "meter": "4/4",
+    "measures": 55,
+    "fixes": 3
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 3
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 14,
+    "bad": 14,
+    "meter": "4/4",
+    "measures": 54,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 55,
+    "fixes": 3
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 24,
+    "bad": 24,
+    "meter": "4/4",
+    "measures": 54,
+    "fixes": 4
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 55,
+    "fixes": 2
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 55,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "雨花石": {
+  "done": true,
+  "sec": 158,
+  "current_score": 22,
+  "improved": true,
+  "best": {
+   "variant": "x15+修拍",
+   "score": 9,
+   "bad": 9,
+   "fix_meter": null,
+   "fixes": 10
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 137,
+   "nominal": 2.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 14,
+   "slots": 137
+  },
+  "autofix": [
+   {
+    "ambiguous": 3,
+    "fixes": 11,
+    "score": 11,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 11,
+    "score": 11,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 10,
+    "score": 10,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 9,
+    "score": 10,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 10,
+    "score": 9,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 11,
+    "score": 9,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 10,
+    "score": 10,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 22,
+    "bad": 22,
+    "meter": "2/4",
+    "measures": 131
+   },
+   {
+    "variant": "sharp",
+    "score": 22,
+    "bad": 22,
+    "meter": "2/4",
+    "measures": 131
+   },
+   {
+    "variant": "x2",
+    "score": 20,
+    "bad": 20,
+    "meter": "2/4",
+    "measures": 131
+   },
+   {
+    "variant": "sharp2x",
+    "score": 19,
+    "bad": 19,
+    "meter": "2/4",
+    "measures": 131
+   },
+   {
+    "variant": "x15",
+    "score": 19,
+    "bad": 19,
+    "meter": "2/4",
+    "measures": 131
+   },
+   {
+    "variant": "a1400",
+    "score": 20,
+    "bad": 20,
+    "meter": "2/4",
+    "measures": 131
+   },
+   {
+    "variant": "合并",
+    "score": 20,
+    "bad": 20,
+    "meter": "2/4",
+    "measures": 131
+   },
+   {
+    "variant": "base+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "2/4",
+    "measures": 131,
+    "fixes": 11
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "2/4",
+    "measures": 131,
+    "fixes": 11
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 10,
+    "bad": 10,
+    "meter": "2/4",
+    "measures": 131,
+    "fixes": 10
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 10,
+    "bad": 10,
+    "meter": "2/4",
+    "measures": 131,
+    "fixes": 9
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 9,
+    "bad": 9,
+    "meter": "2/4",
+    "measures": 131,
+    "fixes": 10
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 9,
+    "bad": 9,
+    "meter": "2/4",
+    "measures": 131,
+    "fixes": 11
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 10,
+    "bad": 10,
+    "meter": "2/4",
+    "measures": 131,
+    "fixes": 10
+   }
+  ],
+  "written": true
+ },
+ "一剪梅": {
+  "done": true,
+  "sec": 101,
+  "current_score": 11,
+  "improved": true,
+  "best": {
+   "variant": "合并+修拍",
+   "score": 3,
+   "bad": 3,
+   "fix_meter": null,
+   "fixes": 2
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 5,
+   "nominal": 4.0,
+   "pickup": 3,
+   "ref": "sharp2x",
+   "replaced": 9,
+   "slots": 38
+  },
+  "autofix": [
+   {
+    "ambiguous": 5,
+    "fixes": 5,
+    "score": 15,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 4,
+    "score": 11,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 5,
+    "fixes": 3,
+    "score": 16,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 3,
+    "score": 8,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 6,
+    "score": 13,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 4,
+    "score": 9,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 3,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 20,
+    "bad": 20,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "sharp",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "x2",
+    "score": 19,
+    "bad": 19,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "sharp2x",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 38
+   },
+   {
+    "variant": "x15",
+    "score": 19,
+    "bad": 19,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "a1400",
+    "score": 13,
+    "bad": 13,
+    "meter": "4/4",
+    "measures": 38
+   },
+   {
+    "variant": "合并",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 38
+   },
+   {
+    "variant": "base+修拍",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 5
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 4
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 3
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 8,
+    "bad": 8,
+    "meter": "4/4",
+    "measures": 38,
+    "fixes": 3
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 13,
+    "bad": 13,
+    "meter": "4/4",
+    "measures": 39,
+    "fixes": 6
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 38,
+    "fixes": 4
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 38,
+    "fixes": 2
+   }
+  ],
+  "written": true
+ },
+ "love": {
+  "done": true,
+  "sec": 107,
+  "current_score": 16,
+  "improved": true,
+  "best": {
+   "variant": "sharp2x",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 2,
+   "ref": "sharp2x",
+   "replaced": 3,
+   "slots": 47
+  },
+  "autofix": [
+   {
+    "ambiguous": 4,
+    "fixes": 1,
+    "score": 15,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 1,
+    "score": 15,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 6,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 1,
+    "score": 16,
+    "variant": "x15+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "sharp",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "x2",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 57
+   },
+   {
+    "variant": "sharp2x",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 47
+   },
+   {
+    "variant": "x15",
+    "score": 17,
+    "bad": 17,
+    "meter": "4/4",
+    "measures": 57
+   },
+   {
+    "variant": "a1400",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 47
+   },
+   {
+    "variant": "base+修拍",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 1
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 57,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 57,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "儿行千里": {
+  "done": true,
+  "sec": 79,
+  "current_score": 17,
+  "improved": true,
+  "best": {
+   "variant": "sharp2x+修拍",
+   "score": 4,
+   "bad": 4,
+   "fix_meter": null,
+   "fixes": 1
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 5,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 4,
+   "slots": 26
+  },
+  "autofix": [
+   {
+    "ambiguous": 6,
+    "fixes": 3,
+    "score": 14,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 5,
+    "fixes": 3,
+    "score": 10,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 4,
+    "score": 14,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 4,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 5,
+    "score": 11,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 5,
+    "fixes": 3,
+    "score": 13,
+    "variant": "a1400+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 17,
+    "bad": 17,
+    "meter": "4/4",
+    "measures": 26
+   },
+   {
+    "variant": "sharp",
+    "score": 13,
+    "bad": 13,
+    "meter": "4/4",
+    "measures": 26
+   },
+   {
+    "variant": "x2",
+    "score": 18,
+    "bad": 18,
+    "meter": "4/4",
+    "measures": 26
+   },
+   {
+    "variant": "sharp2x",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 26
+   },
+   {
+    "variant": "x15",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 26
+   },
+   {
+    "variant": "a1400",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 26
+   },
+   {
+    "variant": "合并",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 26
+   },
+   {
+    "variant": "base+修拍",
+    "score": 14,
+    "bad": 14,
+    "meter": "4/4",
+    "measures": 26,
+    "fixes": 3
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 26,
+    "fixes": 3
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 14,
+    "bad": 14,
+    "meter": "4/4",
+    "measures": 26,
+    "fixes": 4
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 26,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 26,
+    "fixes": 5
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 13,
+    "bad": 13,
+    "meter": "4/4",
+    "measures": 26,
+    "fixes": 3
+   }
+  ],
+  "written": true
+ },
+ "爱的供养": {
+  "done": true,
+  "sec": 111,
+  "current_score": 16,
+  "improved": true,
+  "best": {
+   "variant": "sharp2x",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 2,
+   "ref": "sharp2x",
+   "replaced": 3,
+   "slots": 47
+  },
+  "autofix": [
+   {
+    "ambiguous": 4,
+    "fixes": 1,
+    "score": 15,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 1,
+    "score": 15,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 6,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 1,
+    "score": 16,
+    "variant": "x15+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "sharp",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "x2",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 57
+   },
+   {
+    "variant": "sharp2x",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 47
+   },
+   {
+    "variant": "x15",
+    "score": 17,
+    "bad": 17,
+    "meter": "4/4",
+    "measures": 57
+   },
+   {
+    "variant": "a1400",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 47
+   },
+   {
+    "variant": "base+修拍",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 1
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 57,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 57,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "月下的凤尾竹": {
+  "done": true,
+  "sec": 122,
+  "current_score": 13,
+  "improved": true,
+  "best": {
+   "variant": "a1400+修拍",
+   "score": 5,
+   "bad": 5,
+   "fix_meter": null,
+   "fixes": 2
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 7,
+   "nominal": 3.0,
+   "pickup": 0,
+   "ref": "a1400",
+   "replaced": 5,
+   "slots": 107
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 11,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 13,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 7,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 3,
+    "score": 8,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 7,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 5,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 5,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 13,
+    "bad": 13,
+    "meter": "3/4",
+    "measures": 107
+   },
+   {
+    "variant": "sharp",
+    "score": 15,
+    "bad": 15,
+    "meter": "3/4",
+    "measures": 107
+   },
+   {
+    "variant": "x2",
+    "score": 9,
+    "bad": 9,
+    "meter": "3/4",
+    "measures": 107
+   },
+   {
+    "variant": "sharp2x",
+    "score": 11,
+    "bad": 11,
+    "meter": "3/4",
+    "measures": 107
+   },
+   {
+    "variant": "x15",
+    "score": 9,
+    "bad": 9,
+    "meter": "3/4",
+    "measures": 107
+   },
+   {
+    "variant": "a1400",
+    "score": 7,
+    "bad": 7,
+    "meter": "3/4",
+    "measures": 107
+   },
+   {
+    "variant": "合并",
+    "score": 7,
+    "bad": 7,
+    "meter": "3/4",
+    "measures": 107
+   },
+   {
+    "variant": "base+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "3/4",
+    "measures": 107,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 13,
+    "bad": 13,
+    "meter": "3/4",
+    "measures": 107,
+    "fixes": 2
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 7,
+    "bad": 7,
+    "meter": "3/4",
+    "measures": 107,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 8,
+    "bad": 8,
+    "meter": "3/4",
+    "measures": 107,
+    "fixes": 3
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 7,
+    "bad": 7,
+    "meter": "3/4",
+    "measures": 107,
+    "fixes": 2
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "3/4",
+    "measures": 107,
+    "fixes": 2
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "3/4",
+    "measures": 107,
+    "fixes": 2
+   }
+  ],
+  "written": true
+ },
+ "花好月圆合奏曲1": {
+  "done": true,
+  "sec": 122,
+  "current_score": 12,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 1,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 12,
+   "slots": 64
+  },
+  "autofix": [
+   {
+    "ambiguous": 6,
+    "fixes": 1,
+    "score": 28,
+    "variant": "sharp+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 12,
+    "bad": 12,
+    "meter": "4/4",
+    "measures": 65
+   },
+   {
+    "variant": "sharp",
+    "score": 29,
+    "bad": 29,
+    "meter": "4/4",
+    "measures": 66
+   },
+   {
+    "variant": "x2",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 68
+   },
+   {
+    "variant": "sharp2x",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 64
+   },
+   {
+    "variant": "x15",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 69
+   },
+   {
+    "variant": "a1400",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 67
+   },
+   {
+    "variant": "合并",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 64
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 28,
+    "bad": 28,
+    "meter": "4/4",
+    "measures": 66,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "花好月圆合奏2": {
+  "done": true,
+  "sec": 95,
+  "current_score": 10,
+  "improved": true,
+  "best": {
+   "variant": "sharp2x",
+   "score": 6,
+   "bad": 6,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 15,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 17,
+   "slots": 37
+  },
+  "autofix": [],
+  "results": [
+   {
+    "variant": "base",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 29
+   },
+   {
+    "variant": "sharp",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 29
+   },
+   {
+    "variant": "x2",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 33
+   },
+   {
+    "variant": "sharp2x",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 31
+   },
+   {
+    "variant": "x15",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 40
+   },
+   {
+    "variant": "a1400",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "合并",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 31
+   }
+  ],
+  "written": true
+ },
+ "凉凉": {
+  "done": true,
+  "sec": 89,
+  "current_score": 10,
+  "improved": true,
+  "best": {
+   "variant": "sharp+修拍",
+   "score": 7,
+   "bad": 7,
+   "fix_meter": null,
+   "fixes": 3
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 8,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "a1400",
+   "replaced": 5,
+   "slots": 75
+  },
+  "autofix": [
+   {
+    "ambiguous": 2,
+    "fixes": 2,
+    "score": 8,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 3,
+    "score": 7,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 7,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 1,
+    "score": 7,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 76
+   },
+   {
+    "variant": "sharp",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 75
+   },
+   {
+    "variant": "a1400",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 75
+   },
+   {
+    "variant": "合并",
+    "score": 8,
+    "bad": 8,
+    "meter": "4/4",
+    "measures": 75
+   },
+   {
+    "variant": "base+修拍",
+    "score": 8,
+    "bad": 8,
+    "meter": "4/4",
+    "measures": 76,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 75,
+    "fixes": 3
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 75,
+    "fixes": 2
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 75,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "在那遥远的地方": {
+  "done": true,
+  "sec": 82,
+  "current_score": 9,
+  "improved": true,
+  "best": {
+   "variant": "x2",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 1,
+   "nominal": 4.0,
+   "pickup": 3,
+   "ref": "x2",
+   "replaced": 1,
+   "slots": 15
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 8,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 1,
+    "score": 11,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 0,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 0,
+    "variant": "a1400+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 15
+   },
+   {
+    "variant": "sharp",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 15
+   },
+   {
+    "variant": "x2",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 15
+   },
+   {
+    "variant": "sharp2x",
+    "score": 12,
+    "bad": 12,
+    "meter": "4/4",
+    "measures": 15
+   },
+   {
+    "variant": "x15",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 15
+   },
+   {
+    "variant": "a1400",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 15
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 15
+   },
+   {
+    "variant": "base+修拍",
+    "score": 8,
+    "bad": 8,
+    "meter": "4/4",
+    "measures": 15,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 15,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 15,
+    "fixes": 1
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 15,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "倩女幽魂": {
+  "done": true,
+  "sec": 127,
+  "current_score": 9,
+  "improved": true,
+  "best": {
+   "variant": "base+修拍",
+   "score": 8,
+   "bad": 8,
+   "fix_meter": null,
+   "fixes": 4
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 66,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 14,
+   "slots": 66
+  },
+  "autofix": [
+   {
+    "ambiguous": 4,
+    "fixes": 4,
+    "score": 8,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 5,
+    "fixes": 5,
+    "score": 9,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 10,
+    "fixes": 3,
+    "score": 12,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 23,
+    "fixes": 11,
+    "score": 26,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 9,
+    "fixes": 2,
+    "score": 16,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 8,
+    "fixes": 3,
+    "score": 10,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 6,
+    "fixes": 4,
+    "score": 11,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 53
+   },
+   {
+    "variant": "sharp",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 53
+   },
+   {
+    "variant": "x2",
+    "score": 13,
+    "bad": 13,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "sharp2x",
+    "score": 36,
+    "bad": 36,
+    "meter": "4/4",
+    "measures": 55
+   },
+   {
+    "variant": "x15",
+    "score": 17,
+    "bad": 17,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "a1400",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 56
+   },
+   {
+    "variant": "合并",
+    "score": 12,
+    "bad": 12,
+    "meter": "4/4",
+    "measures": 53
+   },
+   {
+    "variant": "base+修拍",
+    "score": 8,
+    "bad": 8,
+    "meter": "4/4",
+    "measures": 53,
+    "fixes": 4
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 53,
+    "fixes": 5
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 12,
+    "bad": 12,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 3
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 26,
+    "bad": 26,
+    "meter": "4/4",
+    "measures": 55,
+    "fixes": 11
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 16,
+    "bad": 16,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 2
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 56,
+    "fixes": 3
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 53,
+    "fixes": 4
+   }
+  ],
+  "written": true
+ },
+ "滚滚红尘": {
+  "done": true,
+  "sec": 101,
+  "current_score": 8,
+  "improved": true,
+  "best": {
+   "variant": "x2+修拍",
+   "score": 3,
+   "bad": 3,
+   "fix_meter": null,
+   "fixes": 3
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 6,
+   "nominal": 3.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 1,
+   "slots": 47
+  },
+  "autofix": [
+   {
+    "ambiguous": 2,
+    "fixes": 3,
+    "score": 5,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 5,
+    "fixes": 3,
+    "score": 11,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 3,
+    "score": 3,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 2,
+    "score": 7,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 3,
+    "score": 4,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 3,
+    "score": 4,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 3,
+    "score": 3,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 8,
+    "bad": 8,
+    "meter": "3/4",
+    "measures": 47
+   },
+   {
+    "variant": "sharp",
+    "score": 14,
+    "bad": 14,
+    "meter": "3/4",
+    "measures": 47
+   },
+   {
+    "variant": "x2",
+    "score": 6,
+    "bad": 6,
+    "meter": "3/4",
+    "measures": 47
+   },
+   {
+    "variant": "sharp2x",
+    "score": 9,
+    "bad": 9,
+    "meter": "3/4",
+    "measures": 47
+   },
+   {
+    "variant": "x15",
+    "score": 7,
+    "bad": 7,
+    "meter": "3/4",
+    "measures": 47
+   },
+   {
+    "variant": "a1400",
+    "score": 7,
+    "bad": 7,
+    "meter": "3/4",
+    "measures": 47
+   },
+   {
+    "variant": "合并",
+    "score": 6,
+    "bad": 6,
+    "meter": "3/4",
+    "measures": 47
+   },
+   {
+    "variant": "base+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "3/4",
+    "measures": 47,
+    "fixes": 3
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "3/4",
+    "measures": 47,
+    "fixes": 3
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "3/4",
+    "measures": 47,
+    "fixes": 3
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 7,
+    "bad": 7,
+    "meter": "3/4",
+    "measures": 47,
+    "fixes": 2
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "3/4",
+    "measures": 47,
+    "fixes": 3
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "3/4",
+    "measures": 47,
+    "fixes": 3
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "3/4",
+    "measures": 47,
+    "fixes": 3
+   }
+  ],
+  "written": true
+ },
+ "结婚吧": {
+  "done": true,
+  "sec": 103,
+  "current_score": 7,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 1,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 2,
+   "slots": 40
+  },
+  "autofix": [
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 2,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 1,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 2,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 2,
+    "variant": "a1400+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 40
+   },
+   {
+    "variant": "sharp",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 39
+   },
+   {
+    "variant": "x2",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 40
+   },
+   {
+    "variant": "sharp2x",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 40
+   },
+   {
+    "variant": "x15",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 40
+   },
+   {
+    "variant": "a1400",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 40
+   },
+   {
+    "variant": "合并",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 40
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 40,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 40,
+    "fixes": 2
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 40,
+    "fixes": 2
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 40,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "花好月圆": {
+  "done": true,
+  "sec": 131,
+  "current_score": 7,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 11,
+   "slots": 32
+  },
+  "autofix": [
+   {
+    "ambiguous": 6,
+    "fixes": 1,
+    "score": 6,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 5,
+    "fixes": 2,
+    "score": 5,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 2,
+    "score": 2,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 1,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 2,
+    "score": 3,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 1,
+    "score": 3,
+    "variant": "a1400+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "sharp",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "x2",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "sharp2x",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "x15",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "a1400",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "base+修拍",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 32,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 32,
+    "fixes": 2
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 32,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 32,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 32,
+    "fixes": 2
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 32,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "女儿情": {
+  "done": true,
+  "sec": 72,
+  "current_score": 5,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 2,
+   "bad": 2,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 2,
+   "nominal": 2.0,
+   "pickup": 1,
+   "ref": "x2",
+   "replaced": 3,
+   "slots": 55
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 3,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 2,
+    "variant": "sharp2x+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 5,
+    "bad": 5,
+    "meter": "2/4",
+    "measures": 55
+   },
+   {
+    "variant": "sharp",
+    "score": 5,
+    "bad": 5,
+    "meter": "2/4",
+    "measures": 55
+   },
+   {
+    "variant": "x2",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 55
+   },
+   {
+    "variant": "sharp2x",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 55
+   },
+   {
+    "variant": "x15",
+    "score": 4,
+    "bad": 4,
+    "meter": "2/4",
+    "measures": 55
+   },
+   {
+    "variant": "a1400",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 55
+   },
+   {
+    "variant": "合并",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 55
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 55,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 55,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "小草": {
+  "done": true,
+  "sec": 40,
+  "current_score": 5,
+  "improved": true,
+  "best": {
+   "variant": "a1400+修拍",
+   "score": 2,
+   "bad": 2,
+   "fix_meter": null,
+   "fixes": 1
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 3,
+   "nominal": 2.0,
+   "pickup": 0,
+   "ref": "a1400",
+   "replaced": 0,
+   "slots": 36
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 3,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 3,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 2,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 2,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 5,
+    "bad": 5,
+    "meter": "2/4",
+    "measures": 38
+   },
+   {
+    "variant": "sharp",
+    "score": 5,
+    "bad": 5,
+    "meter": "2/4",
+    "measures": 38
+   },
+   {
+    "variant": "a1400",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 36
+   },
+   {
+    "variant": "合并",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 36
+   },
+   {
+    "variant": "base+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 38,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 38,
+    "fixes": 2
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 36,
+    "fixes": 1
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 36,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "我的祖国": {
+  "done": true,
+  "sec": 110,
+  "current_score": 6,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 2,
+   "bad": 2,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 2,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 4,
+   "slots": 20
+  },
+  "autofix": [
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 5,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 4,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 3,
+    "fixes": 1,
+    "score": 6,
+    "variant": "a1400+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 22
+   },
+   {
+    "variant": "sharp",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 20
+   },
+   {
+    "variant": "x2",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 20
+   },
+   {
+    "variant": "sharp2x",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 20
+   },
+   {
+    "variant": "x15",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 20
+   },
+   {
+    "variant": "a1400",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 21
+   },
+   {
+    "variant": "合并",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 20
+   },
+   {
+    "variant": "base+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 22,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 20,
+    "fixes": 1
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 21,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "星月神话": {
+  "done": true,
+  "sec": 104,
+  "current_score": 6,
+  "improved": true,
+  "best": {
+   "variant": "x2+修拍",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": 2
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 2,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 2,
+   "slots": 63
+  },
+  "autofix": [
+   {
+    "ambiguous": 1,
+    "fixes": 3,
+    "score": 3,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 2,
+    "score": 12,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 1,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 4,
+    "fixes": 1,
+    "score": 13,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 5,
+    "score": 2,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 2,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 63
+   },
+   {
+    "variant": "sharp",
+    "score": 14,
+    "bad": 14,
+    "meter": "4/4",
+    "measures": 62
+   },
+   {
+    "variant": "x2",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 63
+   },
+   {
+    "variant": "sharp2x",
+    "score": 14,
+    "bad": 14,
+    "meter": "4/4",
+    "measures": 65
+   },
+   {
+    "variant": "x15",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 63
+   },
+   {
+    "variant": "a1400",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 63
+   },
+   {
+    "variant": "合并",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 63
+   },
+   {
+    "variant": "base+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 63,
+    "fixes": 3
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 12,
+    "bad": 12,
+    "meter": "4/4",
+    "measures": 62,
+    "fixes": 2
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 63,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 13,
+    "bad": 13,
+    "meter": "4/4",
+    "measures": 65,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 63,
+    "fixes": 5
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 63,
+    "fixes": 2
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 63,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "采蘑菇的小姑娘": {
+  "done": true,
+  "sec": 76,
+  "current_score": 6,
+  "improved": true,
+  "best": {
+   "variant": "sharp2x",
+   "score": 4,
+   "bad": 4,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 4,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 2,
+   "slots": 34
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 5,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 5,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 5,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 5,
+    "variant": "a1400+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "sharp",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "x2",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "sharp2x",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "x15",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "a1400",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "合并",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 34
+   },
+   {
+    "variant": "base+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 34,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 34,
+    "fixes": 1
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 34,
+    "fixes": 1
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 34,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "刀剑如梦": {
+  "done": true,
+  "sec": 95,
+  "current_score": 5,
+  "improved": true,
+  "best": {
+   "variant": "x2",
+   "score": 2,
+   "bad": 2,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 2,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 0,
+   "slots": 27
+  },
+  "autofix": [
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 3,
+    "variant": "sharp2x+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "sharp",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "x2",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "sharp2x",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 26
+   },
+   {
+    "variant": "x15",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "a1400",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "合并",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 26,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "小芳": {
+  "done": true,
+  "sec": 60,
+  "current_score": 4,
+  "improved": true,
+  "best": {
+   "variant": "a1400",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 1,
+   "nominal": 4.0,
+   "pickup": 1,
+   "ref": "a1400",
+   "replaced": 0,
+   "slots": 35
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 3,
+    "variant": "base+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 37
+   },
+   {
+    "variant": "sharp",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 36
+   },
+   {
+    "variant": "a1400",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 35
+   },
+   {
+    "variant": "合并",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 35
+   },
+   {
+    "variant": "base+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 37,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "父亲-背影": {
+  "done": true,
+  "sec": 96,
+  "current_score": 5,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 4,
+   "slots": 30
+  },
+  "autofix": [
+   {
+    "ambiguous": 4,
+    "fixes": 1,
+    "score": 5,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "x15+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 29
+   },
+   {
+    "variant": "sharp",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "x2",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 29
+   },
+   {
+    "variant": "sharp2x",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "x15",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 29
+   },
+   {
+    "variant": "a1400",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 29
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 30,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 29,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "荷塘月色F": {
+  "done": true,
+  "sec": 42,
+  "current_score": 5,
+  "improved": false,
+  "best": {
+   "variant": "base",
+   "score": 5,
+   "bad": 5,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 5,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 0,
+   "slots": 30
+  },
+  "autofix": [],
+  "results": [
+   {
+    "variant": "base",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "sharp",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "x15",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "a1400",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "合并",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 30
+   }
+  ]
+ },
+ "送别": {
+  "done": true,
+  "sec": 68,
+  "current_score": 5,
+  "improved": true,
+  "best": {
+   "variant": "x2",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 0,
+   "slots": 28
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 4,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 5,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 3,
+    "score": 12,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 0,
+    "variant": "x15+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 28
+   },
+   {
+    "variant": "sharp",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 28
+   },
+   {
+    "variant": "x2",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 28
+   },
+   {
+    "variant": "sharp2x",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 28
+   },
+   {
+    "variant": "x15",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 28
+   },
+   {
+    "variant": "a1400",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 28
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 28
+   },
+   {
+    "variant": "base+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 28,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 28,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 12,
+    "bad": 12,
+    "meter": "4/4",
+    "measures": 28,
+    "fixes": 3
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 28,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "铁血丹心3": {
+  "done": true,
+  "sec": 100,
+  "current_score": 5,
+  "improved": true,
+  "best": {
+   "variant": "sharp2x+修拍",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": 1
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 45,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 7,
+   "slots": 45
+  },
+  "autofix": [
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 4,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 2,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 2,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 2,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 37
+   },
+   {
+    "variant": "sharp",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 37
+   },
+   {
+    "variant": "x2",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 37
+   },
+   {
+    "variant": "sharp2x",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 37
+   },
+   {
+    "variant": "x15",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 37
+   },
+   {
+    "variant": "a1400",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 37
+   },
+   {
+    "variant": "合并",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 37
+   },
+   {
+    "variant": "base+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 37,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 37,
+    "fixes": 1
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 37,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 37,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 37,
+    "fixes": 1
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 37,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "铁血丹心gepu": {
+  "done": true,
+  "sec": 77,
+  "current_score": 5,
+  "improved": true,
+  "best": {
+   "variant": "base+修拍",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": 4
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 5,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 6,
+   "slots": 60
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 4,
+    "score": 1,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 4,
+    "score": 1,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 4,
+    "score": 1,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 4,
+    "score": 1,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 4,
+    "score": 1,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 60
+   },
+   {
+    "variant": "sharp",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 60
+   },
+   {
+    "variant": "x15",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 60
+   },
+   {
+    "variant": "a1400",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 60
+   },
+   {
+    "variant": "合并",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 60
+   },
+   {
+    "variant": "base+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 60,
+    "fixes": 4
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 60,
+    "fixes": 4
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 60,
+    "fixes": 4
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 60,
+    "fixes": 4
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 60,
+    "fixes": 4
+   }
+  ],
+  "written": true
+ },
+ "月光": {
+  "done": true,
+  "sec": 116,
+  "current_score": 4,
+  "improved": true,
+  "best": {
+   "variant": "合并+修拍",
+   "score": 2,
+   "bad": 2,
+   "fix_meter": null,
+   "fixes": 1
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 3,
+   "nominal": 2.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 1,
+   "slots": 49
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 3,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 3,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 5,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 8,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 5,
+    "score": 4,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 4,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 2,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 4,
+    "bad": 4,
+    "meter": "2/4",
+    "measures": 49
+   },
+   {
+    "variant": "sharp",
+    "score": 4,
+    "bad": 4,
+    "meter": "2/4",
+    "measures": 49
+   },
+   {
+    "variant": "x2",
+    "score": 6,
+    "bad": 6,
+    "meter": "2/4",
+    "measures": 64
+   },
+   {
+    "variant": "sharp2x",
+    "score": 9,
+    "bad": 9,
+    "meter": "2/4",
+    "measures": 52
+   },
+   {
+    "variant": "x15",
+    "score": 9,
+    "bad": 9,
+    "meter": "2/4",
+    "measures": 66
+   },
+   {
+    "variant": "a1400",
+    "score": 6,
+    "bad": 6,
+    "meter": "2/4",
+    "measures": 57
+   },
+   {
+    "variant": "合并",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 49
+   },
+   {
+    "variant": "base+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 49,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 49,
+    "fixes": 1
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 5,
+    "bad": 5,
+    "meter": "2/4",
+    "measures": 64,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 8,
+    "bad": 8,
+    "meter": "2/4",
+    "measures": 52,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "2/4",
+    "measures": 66,
+    "fixes": 5
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "2/4",
+    "measures": 57,
+    "fixes": 2
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 49,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "月老掉线": {
+  "done": true,
+  "sec": 132,
+  "current_score": 3,
+  "improved": true,
+  "best": {
+   "variant": "base+修拍",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": 2
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 3,
+   "nominal": 4.0,
+   "pickup": 1,
+   "ref": "base",
+   "replaced": 1,
+   "slots": 59
+  },
+  "autofix": [
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 1,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 2,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 1,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 1,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 1,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 1,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 1,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 59
+   },
+   {
+    "variant": "sharp",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 59
+   },
+   {
+    "variant": "x2",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 59
+   },
+   {
+    "variant": "sharp2x",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 59
+   },
+   {
+    "variant": "x15",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 59
+   },
+   {
+    "variant": "a1400",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 59
+   },
+   {
+    "variant": "合并",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 59
+   },
+   {
+    "variant": "base+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 59,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 59,
+    "fixes": 2
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 59,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 59,
+    "fixes": 2
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 59,
+    "fixes": 2
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 59,
+    "fixes": 2
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 59,
+    "fixes": 2
+   }
+  ],
+  "written": true
+ },
+ "雨碎江南": {
+  "done": true,
+  "sec": 93,
+  "current_score": 4,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 1,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "a1400",
+   "replaced": 3,
+   "slots": 31
+  },
+  "autofix": [
+   {
+    "ambiguous": 7,
+    "fixes": 6,
+    "score": 23,
+    "variant": "sharp2x+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "sharp",
+    "score": 21,
+    "bad": 21,
+    "meter": "4/4",
+    "measures": 31
+   },
+   {
+    "variant": "x2",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 30
+   },
+   {
+    "variant": "sharp2x",
+    "score": 29,
+    "bad": 29,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "x15",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 31
+   },
+   {
+    "variant": "a1400",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 31
+   },
+   {
+    "variant": "合并",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 31
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 23,
+    "bad": 23,
+    "meter": "4/4",
+    "measures": 32,
+    "fixes": 6
+   }
+  ],
+  "written": true
+ },
+ "军港之夜": {
+  "done": true,
+  "sec": 140,
+  "current_score": 3,
+  "improved": true,
+  "best": {
+   "variant": "sharp+修拍",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": 1
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 2,
+   "nominal": 2.0,
+   "pickup": 0,
+   "ref": "sharp",
+   "replaced": 3,
+   "slots": 45
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 2,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 4,
+    "score": 1,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 45
+   },
+   {
+    "variant": "sharp",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 45
+   },
+   {
+    "variant": "x2",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 45
+   },
+   {
+    "variant": "sharp2x",
+    "score": 5,
+    "bad": 5,
+    "meter": "2/4",
+    "measures": 45
+   },
+   {
+    "variant": "x15",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 45
+   },
+   {
+    "variant": "a1400",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 45
+   },
+   {
+    "variant": "合并",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 45
+   },
+   {
+    "variant": "base+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 45,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "2/4",
+    "measures": 45,
+    "fixes": 1
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "2/4",
+    "measures": 45,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "2/4",
+    "measures": 45,
+    "fixes": 4
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "2/4",
+    "measures": 45,
+    "fixes": 1
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "2/4",
+    "measures": 45,
+    "fixes": 1
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "2/4",
+    "measures": 45,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "在那桃花盛开的地方": {
+  "done": true,
+  "sec": 75,
+  "current_score": 3,
+  "improved": true,
+  "best": {
+   "variant": "a1400+修拍",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": 1
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 2,
+   "nominal": 2.0,
+   "pickup": 0,
+   "ref": "a1400",
+   "replaced": 0,
+   "slots": 24
+  },
+  "autofix": [
+   {
+    "ambiguous": 2,
+    "fixes": 1,
+    "score": 2,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 1,
+    "score": 2,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 8,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 1,
+    "score": 4,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 2,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 1,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 1,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 24
+   },
+   {
+    "variant": "sharp",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 24
+   },
+   {
+    "variant": "x2",
+    "score": 7,
+    "bad": 24,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "sharp2x",
+    "score": 5,
+    "bad": 5,
+    "meter": "2/4",
+    "measures": 24
+   },
+   {
+    "variant": "x15",
+    "score": 3,
+    "bad": 3,
+    "meter": "2/4",
+    "measures": 24
+   },
+   {
+    "variant": "a1400",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 24
+   },
+   {
+    "variant": "合并",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 24
+   },
+   {
+    "variant": "base+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 8,
+    "bad": 24,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "2/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "2/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "2/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "2/4",
+    "measures": 24,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "梁祝": {
+  "done": true,
+  "sec": 166,
+  "current_score": 3,
+  "improved": true,
+  "best": {
+   "variant": "x2",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 97,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 0,
+   "slots": 97
+  },
+  "autofix": [
+   {
+    "ambiguous": 1,
+    "fixes": 2,
+    "score": 1,
+    "variant": "x15+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 2,
+    "variant": "a1400+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 82
+   },
+   {
+    "variant": "sharp",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 82
+   },
+   {
+    "variant": "x2",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 82
+   },
+   {
+    "variant": "sharp2x",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 82
+   },
+   {
+    "variant": "x15",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 82
+   },
+   {
+    "variant": "a1400",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 82
+   },
+   {
+    "variant": "合并",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 82
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 82,
+    "fixes": 2
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 82,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "痴情冢": {
+  "done": true,
+  "sec": 98,
+  "current_score": 3,
+  "improved": false,
+  "best": {
+   "variant": "base",
+   "score": 3,
+   "bad": 3,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 3,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 3,
+   "slots": 35
+  },
+  "autofix": [],
+  "results": [
+   {
+    "variant": "base",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 35
+   },
+   {
+    "variant": "sharp",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 35
+   },
+   {
+    "variant": "x2",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 35
+   },
+   {
+    "variant": "sharp2x",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 35
+   },
+   {
+    "variant": "x15",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 35
+   },
+   {
+    "variant": "a1400",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 35
+   },
+   {
+    "variant": "合并",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 35
+   }
+  ]
+ },
+ "小小_2": {
+  "done": true,
+  "sec": 84,
+  "current_score": 2,
+  "improved": true,
+  "best": {
+   "variant": "x2",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 3.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 0,
+   "slots": 28
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "sharp+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 2,
+    "bad": 2,
+    "meter": "3/4",
+    "measures": 28
+   },
+   {
+    "variant": "sharp",
+    "score": 2,
+    "bad": 2,
+    "meter": "3/4",
+    "measures": 28
+   },
+   {
+    "variant": "x2",
+    "score": 0,
+    "bad": 0,
+    "meter": "3/4",
+    "measures": 28
+   },
+   {
+    "variant": "sharp2x",
+    "score": 0,
+    "bad": 0,
+    "meter": "3/4",
+    "measures": 28
+   },
+   {
+    "variant": "x15",
+    "score": 0,
+    "bad": 0,
+    "meter": "3/4",
+    "measures": 28
+   },
+   {
+    "variant": "a1400",
+    "score": 0,
+    "bad": 0,
+    "meter": "3/4",
+    "measures": 28
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "3/4",
+    "measures": 28
+   },
+   {
+    "variant": "base+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "3/4",
+    "measures": 28,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "3/4",
+    "measures": 28,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "忘尘谷": {
+  "done": true,
+  "sec": 111,
+  "current_score": 2,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 1,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 9,
+   "slots": 52
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 3,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 3,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 4,
+    "variant": "x15+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 52
+   },
+   {
+    "variant": "sharp",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 57
+   },
+   {
+    "variant": "x2",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 60
+   },
+   {
+    "variant": "sharp2x",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 58
+   },
+   {
+    "variant": "x15",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 58
+   },
+   {
+    "variant": "a1400",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 59
+   },
+   {
+    "variant": "合并",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 52
+   },
+   {
+    "variant": "base+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 52,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 57,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 58,
+    "fixes": 2
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 58,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "恋人心": {
+  "done": true,
+  "sec": 106,
+  "current_score": 2,
+  "improved": true,
+  "best": {
+   "variant": "合并",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 4,
+   "slots": 29
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 6,
+    "fixes": 4,
+    "score": 11,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 1,
+    "score": 6,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 8,
+    "variant": "x15+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 29
+   },
+   {
+    "variant": "sharp",
+    "score": 15,
+    "bad": 15,
+    "meter": "4/4",
+    "measures": 45
+   },
+   {
+    "variant": "x2",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 46
+   },
+   {
+    "variant": "sharp2x",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 36
+   },
+   {
+    "variant": "x15",
+    "score": 9,
+    "bad": 9,
+    "meter": "4/4",
+    "measures": 46
+   },
+   {
+    "variant": "a1400",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 31
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 29
+   },
+   {
+    "variant": "base+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 29,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 11,
+    "bad": 11,
+    "meter": "4/4",
+    "measures": 45,
+    "fixes": 4
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 6,
+    "bad": 6,
+    "meter": "4/4",
+    "measures": 46,
+    "fixes": 1
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 8,
+    "bad": 8,
+    "meter": "4/4",
+    "measures": 46,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "拜无忧": {
+  "done": true,
+  "sec": 91,
+  "current_score": 1,
+  "improved": true,
+  "best": {
+   "variant": "a1400",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 1,
+   "ref": "a1400",
+   "replaced": 1,
+   "slots": 43
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 0,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 0,
+    "variant": "sharp+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 43
+   },
+   {
+    "variant": "sharp",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 43
+   },
+   {
+    "variant": "a1400",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 43
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 43
+   },
+   {
+    "variant": "base+修拍",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 43,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 43,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "母亲-书包": {
+  "done": true,
+  "sec": 122,
+  "current_score": 2,
+  "improved": true,
+  "best": {
+   "variant": "sharp2x",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "sharp2x",
+   "replaced": 6,
+   "slots": 24
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 4,
+    "variant": "sharp+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "sharp",
+    "score": 5,
+    "bad": 5,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "x2",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 25
+   },
+   {
+    "variant": "sharp2x",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "x15",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "a1400",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "base+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 4,
+    "bad": 4,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "铁血丹心": {
+  "done": true,
+  "sec": 94,
+  "current_score": 2,
+  "improved": true,
+  "best": {
+   "variant": "x2",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 36,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 3,
+   "slots": 36
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "base+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 3,
+    "score": 0,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "x15+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "sharp",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "x2",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "sharp2x",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "x15",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "a1400",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "合并",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "base+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 3
+   },
+   {
+    "variant": "x15+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 1
+   }
+  ],
+  "written": true
+ },
+ "铁血丹心2": {
+  "done": true,
+  "sec": 93,
+  "current_score": 2,
+  "improved": true,
+  "best": {
+   "variant": "x2+修拍",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": 2
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 36,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 2,
+   "slots": 36
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 2,
+    "variant": "sharp+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 0,
+    "variant": "x2+修拍"
+   },
+   {
+    "ambiguous": 1,
+    "fixes": 1,
+    "score": 3,
+    "variant": "sharp2x+修拍"
+   },
+   {
+    "ambiguous": 2,
+    "fixes": 2,
+    "score": 2,
+    "variant": "a1400+修拍"
+   },
+   {
+    "ambiguous": 0,
+    "fixes": 2,
+    "score": 0,
+    "variant": "合并+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "sharp",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "x2",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "sharp2x",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "x15",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "a1400",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "合并",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 24
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "x2+修拍",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 2
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 3,
+    "bad": 3,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 1
+   },
+   {
+    "variant": "a1400+修拍",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 2
+   },
+   {
+    "variant": "合并+修拍",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 24,
+    "fixes": 2
+   }
+  ],
+  "written": true
+ },
+ "军中绿花": {
+  "done": true,
+  "sec": 100,
+  "current_score": 1,
+  "improved": false,
+  "best": {
+   "variant": "base",
+   "score": 1,
+   "bad": 1,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 1,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 0,
+   "slots": 16
+  },
+  "autofix": [
+   {
+    "ambiguous": 0,
+    "fixes": 1,
+    "score": 1,
+    "variant": "sharp2x+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "sharp",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 12
+   },
+   {
+    "variant": "x2",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "sharp2x",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "x15",
+    "score": 2,
+    "bad": 2,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "a1400",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "合并",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "sharp2x+修拍",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 16,
+    "fixes": 1
+   }
+  ]
+ },
+ "龙的传人": {
+  "done": true,
+  "sec": 100,
+  "current_score": 1,
+  "improved": true,
+  "best": {
+   "variant": "x2",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "x2",
+   "replaced": 0,
+   "slots": 16
+  },
+  "autofix": [],
+  "results": [
+   {
+    "variant": "base",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "sharp",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "x2",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "sharp2x",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "x15",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 16
+   },
+   {
+    "variant": "a1400",
+    "score": 2,
+    "bad": 16,
+    "meter": "5/4",
+    "measures": 16
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 16
+   }
+  ],
+  "written": true
+ },
+ "一枝梅": {
+  "done": true,
+  "sec": 67,
+  "current_score": 0,
+  "improved": false,
+  "best": {
+   "variant": "base",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 0,
+   "slots": 22
+  },
+  "autofix": [],
+  "results": [
+   {
+    "variant": "base",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 22
+   },
+   {
+    "variant": "sharp",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 22
+   },
+   {
+    "variant": "x2",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 22
+   },
+   {
+    "variant": "sharp2x",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 22
+   },
+   {
+    "variant": "x15",
+    "score": 1,
+    "bad": 1,
+    "meter": "4/4",
+    "measures": 22
+   },
+   {
+    "variant": "a1400",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 22
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 22
+   }
+  ]
+ },
+ "星语心愿": {
+  "done": true,
+  "sec": 73,
+  "current_score": 0,
+  "improved": false,
+  "best": {
+   "variant": "base",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 16,
+   "slots": 32
+  },
+  "autofix": [
+   {
+    "ambiguous": 5,
+    "fixes": 2,
+    "score": 10,
+    "variant": "sharp+修拍"
+   }
+  ],
+  "results": [
+   {
+    "variant": "base",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "sharp",
+    "score": 12,
+    "bad": 12,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "x2",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "sharp2x",
+    "score": 7,
+    "bad": 7,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "x15",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "a1400",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 32
+   },
+   {
+    "variant": "sharp+修拍",
+    "score": 10,
+    "bad": 10,
+    "meter": "4/4",
+    "measures": 32,
+    "fixes": 2
+   }
+  ]
+ },
+ "神话": {
+  "done": true,
+  "sec": 96,
+  "current_score": 0,
+  "improved": false,
+  "best": {
+   "variant": "base",
+   "score": 0,
+   "bad": 0,
+   "fix_meter": null,
+   "fixes": null
+  },
+  "merged": {
+   "default": 0,
+   "no_valid": 0,
+   "nominal": 4.0,
+   "pickup": 0,
+   "ref": "base",
+   "replaced": 0,
+   "slots": 27
+  },
+  "autofix": [],
+  "results": [
+   {
+    "variant": "base",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "sharp",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "x2",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "sharp2x",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "x15",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "a1400",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 27
+   },
+   {
+    "variant": "合并",
+    "score": 0,
+    "bad": 0,
+    "meter": "4/4",
+    "measures": 27
+   }
+  ]
+ }
+}

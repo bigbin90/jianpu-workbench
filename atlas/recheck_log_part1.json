@@ -1,0 +1,66 @@
+{
+ "一剪梅": {
+  "done": true,
+  "sec": 70,
+  "current_score": 21,
+  "improved": true,
+  "best": {
+   "variant": "sharp2x",
+   "score": 12,
+   "bad": 12,
+   "fix_meter": null
+  },
+  "written": true,
+  "note": "手动通过界面按钮验证时写入"
+ },
+ "小小": {
+  "done": true,
+  "sec": 137,
+  "current_score": 32,
+  "improved": true,
+  "best": {
+   "variant": "x2",
+   "score": 27,
+   "bad": 27,
+   "fix_meter": null
+  },
+  "results": [
+   {
+    "variant": "base",
+    "score": 32,
+    "bad": 57,
+    "meter": "4/4",
+    "measures": 57
+   },
+   {
+    "variant": "sharp",
+    "score": 35,
+    "bad": 56,
+    "meter": "4/4",
+    "measures": 57
+   },
+   {
+    "variant": "x2",
+    "score": 27,
+    "bad": 27,
+    "meter": "3/4",
+    "measures": 58
+   },
+   {
+    "variant": "sharp2x",
+    "score": 40,
+    "bad": 57,
+    "meter": "4/4",
+    "measures": 58
+   },
+   {
+    "variant": "a1400",
+    "score": 34,
+    "bad": 54,
+    "meter": "4/4",
+    "measures": 56
+   }
+  ],
+  "written": true
+ }
+}
